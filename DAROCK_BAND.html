@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>DAROCK BAND — Safi, Morocco</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#e51e2a;--red2:#a70f19;--ink:#090909;--paper:#eeeae3;--muted:#aaa39b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--paper);font-family:"DM Sans",sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:10;opacity:.11;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,88%);margin:auto}
+.topbar{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff20;padding:0 6%;position:absolute;top:0;left:0;width:100%;z-index:5;background:linear-gradient(#050505c9,transparent)}
+.brand img{width:145px;height:65px;object-fit:contain;display:block}
+.nav{display:flex;gap:30px;align-items:center}
+.nav a{font-size:10px;letter-spacing:2px;font-weight:800;text-transform:uppercase;color:#ddd;transition:.2s}
+.nav a:hover{color:var(--red)}
+.nav .social{color:var(--red);border:1px solid #e51e2a88;padding:10px 13px}
+.menu{display:none;background:none;border:1px solid #ffffff55;color:white;padding:9px 12px;font-size:20px}
+.hero{min-height:780px;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;padding:125px 6% 80px;background:radial-gradient(ellipse at 50% 35%,#7d1018 0,#35090d 28%,#100607 58%,#080808 78%)}
+.hero:before,.hero:after{content:"";position:absolute;inset:0;pointer-events:none}
+.hero:before{background:linear-gradient(90deg,#080808bb,transparent 35%,transparent 65%,#080808bb),linear-gradient(0deg,#090909 0,transparent 32%,#09090955 100%)}
+.hero:after{background:repeating-linear-gradient(115deg,transparent 0 80px,#ff25300b 81px 83px);mix-blend-mode:screen}
+.glow{position:absolute;width:550px;height:550px;border-radius:50%;background:#e51e2a30;filter:blur(100px);top:10%;left:calc(50% - 275px)}
+.hero-inner{position:relative;z-index:1;max-width:900px}
+.hero-logo{width:min(580px,85vw);height:250px;object-fit:contain;filter:drop-shadow(0 12px 22px #000)}
+.eyebrow{font-size:11px;letter-spacing:5px;text-transform:uppercase;color:#f3c4c4;margin:8px 0 22px}
+.hero h1{font-family:"Barlow Condensed",sans-serif;font-size:clamp(54px,9vw,108px);line-height:.88;text-transform:uppercase;letter-spacing:1px;text-shadow:0 5px 25px #000}
+.hero h1 span{color:var(--red)}
+.hero-sub{margin:25px auto 32px;color:#d1c7c1;font-size:12px;letter-spacing:4px;text-transform:uppercase}
+.cta{display:inline-flex;align-items:center;gap:16px;background:var(--red);padding:15px 24px;font-size:11px;font-weight:900;letter-spacing:2px;text-transform:uppercase;clip-path:polygon(3% 0,100% 0,97% 100%,0 100%);transition:.25s}
+.cta:hover{background:var(--paper);color:#111;transform:translateY(-3px)}
+.location{margin-top:30px;color:#aaa;font-size:10px;letter-spacing:3px;text-transform:uppercase}
+.side-note{position:absolute;right:5%;bottom:14%;writing-mode:vertical-rl;color:#ed2939;font-family:"Barlow Condensed";font-size:19px;letter-spacing:5px;text-transform:uppercase}
+.ticker{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;padding:13px 0;font-family:"Barlow Condensed";font-size:21px;letter-spacing:4px;text-transform:uppercase}
+.ticker span{display:inline-block;padding-left:100%;animation:move 25s linear infinite}
+@keyframes move{to{transform:translateX(-100%)}}
+section{padding:105px 0;position:relative}
+.kicker{color:var(--red);font-size:10px;font-weight:900;letter-spacing:4px;text-transform:uppercase}
+.title{font-family:"Barlow Condensed",sans-serif;font-size:clamp(48px,7vw,86px);line-height:.9;text-transform:uppercase;margin:17px 0 25px}
+.title .red{color:var(--red)}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.story-copy p{color:#b7b0a9;line-height:1.9;font-size:14px;max-width:510px}
+.story-copy .origin{font-family:"Barlow Condensed";font-size:20px;color:#eee;letter-spacing:2px;margin-top:24px}
+.story-art{min-height:390px;position:relative;background:linear-gradient(135deg,#1b1b1b,#4a090e 60%,#100);border:1px solid #ffffff20;display:grid;place-items:center;overflow:hidden}
+.story-art:before{content:"SAFI";font-family:"Barlow Condensed";font-size:clamp(100px,20vw,230px);font-weight:900;color:#ffffff0c;position:absolute;transform:rotate(-12deg)}
+.story-art:after{content:"2025";position:absolute;bottom:20px;right:25px;font-family:"Barlow Condensed";font-size:48px;color:#e51e2a}
+.story-stamp{position:relative;z-index:1;border:1px solid #e51e2a;padding:25px 35px;color:#fff;font-family:"Barlow Condensed";font-size:30px;letter-spacing:4px;transform:rotate(-7deg);text-align:center}
+.release{background:#e9e4dc;color:#111}
+.release .kicker{color:var(--red)}
+.release-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:65px;align-items:center;margin-top:35px}
+.cover{aspect-ratio:1/1;max-width:390px;background:radial-gradient(circle at 50% 40%,#b43a36,#3b1113 55%,#090909);border:1px solid #111;box-shadow:15px 15px 0 var(--red);display:grid;place-items:center;position:relative;overflow:hidden}
+.cover:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 40%,#0009),repeating-linear-gradient(45deg,transparent 0 22px,#fff0 23px 24px)}
+.cover-logo{width:74%;height:42%;object-fit:contain;position:relative;z-index:1}
+.cover-title{position:absolute;bottom:22px;left:22px;font-family:"Barlow Condensed";font-size:43px;line-height:.8;color:white;text-transform:uppercase;font-style:italic;text-shadow:2px 3px #111}
+.release-info .new{font-size:10px;letter-spacing:4px;font-weight:900;color:var(--red)}
+.release-info h3{font-family:"Barlow Condensed";font-size:clamp(65px,10vw,115px);line-height:.85;text-transform:uppercase;margin:16px 0}
+.release-info h3 span{color:var(--red)}
+.release-info p{color:#555;font-size:13px;line-height:1.8;margin:20px 0 28px}
+.spotify{display:inline-flex;align-items:center;gap:12px;background:#111;color:white;padding:15px 22px;font-size:10px;letter-spacing:2px;font-weight:900;text-transform:uppercase;transition:.2s}
+.spotify:hover{background:var(--red);transform:translateY(-3px)}
+.spotify b{color:#1ed760;font-size:18px}
+.band-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:40px}
+.member{border-bottom:3px solid var(--red);background:#141414;transition:.25s}
+.member:hover{transform:translateY(-8px)}
+.member-photo{height:220px;background:linear-gradient(145deg,#292929,#100);display:grid;place-items:center;color:#777;font-family:"Barlow Condensed";font-size:15px;letter-spacing:3px;overflow:hidden}
+.member-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.member-info{padding:17px}
+.member h3{font-family:"Barlow Condensed";font-size:25px;text-transform:uppercase}
+.member p{color:var(--red);font-size:9px;letter-spacing:2px;margin-top:5px;text-transform:uppercase}
+.gallery{background:#111}
+.gallery-head{display:flex;align-items:end;justify-content:space-between;gap:25px}
+.gallery-head p{color:#777;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+.gallery-grid{display:grid;grid-template-columns:1.3fr .7fr .7fr;grid-template-rows:180px 180px;gap:12px;margin-top:35px}
+.shot{background:linear-gradient(135deg,#341014,#171717);border:1px solid #ffffff20;display:grid;place-items:center;color:#777;font-family:"Barlow Condensed";letter-spacing:3px;font-size:13px;overflow:hidden;position:relative}
+.shot:first-child{grid-row:span 2}
+.shot img{width:100%;height:100%;object-fit:cover;position:absolute}
+.shot span{position:relative;z-index:1;background:#0009;padding:8px 12px}
+.closing{padding:90px 0;text-align:center;background:linear-gradient(0deg,#39090d,#0a0808)}
+.closing h2{font-family:"Barlow Condensed";font-size:clamp(65px,12vw,140px);line-height:.8;text-transform:uppercase}
+.closing h2 span{color:var(--red)}
+.closing p{color:#b7aaa5;font-size:10px;letter-spacing:4px;margin:25px 0}
+.social-row{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.social-row a{border:1px solid #ffffff50;padding:12px 18px;font-size:10px;letter-spacing:2px;text-transform:uppercase;transition:.2s}
+.social-row a:hover{background:var(--red);border-color:var(--red)}
+footer{padding:22px 6%;display:flex;justify-content:space-between;gap:15px;color:#777;font-size:9px;letter-spacing:2px;text-transform:uppercase;border-top:1px solid #ffffff18}
+@media(max-width:850px){.nav{gap:14px}.nav a{font-size:9px}.story{gap:30px}.band-grid{grid-template-columns:repeat(3,1fr)}.release-grid{gap:35px}}
+@media(max-width:620px){.topbar{height:70px;padding:0 5%}.brand img{width:115px}.menu{display:block}.nav{display:none;position:absolute;top:70px;left:0;width:100%;padding:22px 7%;background:#090909f5;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--red)}.nav.open{display:flex}.hero{min-height:690px}.hero-logo{height:190px}.side-note{display:none}section{padding:75px 0}.story,.release-grid{grid-template-columns:1fr}.story-art{min-height:260px}.cover{max-width:320px;margin:auto}.band-grid{grid-template-columns:repeat(2,1fr)}.member-photo{height:190px}.gallery-head{display:block}.gallery-head p{margin-top:10px}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:180px 140px}.shot:first-child{grid-row:span 2}footer{flex-direction:column;text-align:center}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home"><img src="darock-logo.png" alt="DAROCK logo"></a>
+  <button class="menu" aria-label="Open menu" onclick="document.querySelector('.nav').classList.toggle('open')">☰</button>
+  <nav class="nav">
+    <a href="#home">Home</a><a href="#story">Story</a><a href="#music">Music</a><a href="#band">The band</a><a href="#gallery">Gallery</a>
+    <a class="social" href="YOUR_INSTAGRAM_LINK" target="_blank" rel="noopener">Instagram ↗</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="glow"></div>
+  <div class="hero-inner">
+    <img class="hero-logo" src="darock-logo.png" alt="DAROCK">
+    <div class="eyebrow">Safi, Morocco · Est. 2025</div>
+    <h1>FIVE SOULS.<br><span>ONE SOUND.</span></h1>
+    <p class="hero-sub">Rock · Jazz · Moroccan Soul</p>
+    <a class="cta" href="#music">Discover our sound <span>↘</span></a>
+    <div class="location">Independent sound from the Atlantic coast</div>
+  </div>
+  <div class="side-note">Turn it up — DAROCK</div>
+</section>
+
+<div class="ticker"><span>◆ DAROCK BAND &nbsp; ◆ BORN IN SAFI &nbsp; ◆ ROCK / JAZZ / MOROCCAN SOUL &nbsp; ◆ EST. 2025 &nbsp;</span></div>
+
+<section id="story">
+  <div class="wrap story">
+    <div class="story-copy">
+      <div class="kicker">01 / The beginning</div>
+      <h2 class="title">BORN IN SAFI.<br><span class="red">MADE TO BE HEARD.</span></h2>
+      <p>It started in Safi, Morocco, in 2025. Five musicians, different backgrounds and influences, brought together by one shared passion: making music that feels honest, loud and alive. This is our beginning — the rest is still being written.</p>
+      <div class="origin">SAFI, MOROCCO — 2025</div>
+    </div>
+    <div class="story-art"><div class="story-stamp">FIVE PEOPLE<br>ONE FREQUENCY</div></div>
+  </div>
+</section>
+
+<section class="release" id="music">
+  <div class="wrap">
+    <div class="kicker">02 / Latest release · 2026</div>
+    <h2 class="title">A SONG FOR <span class="red">THE MOMENT.</span></h2>
+    <div class="release-grid">
+      <div class="cover">
+        <img class="cover-logo" src="images/darock-logo.png" alt="DAROCK logo">
+        <div class="cover-title">Next<br>To Me</div>
+      </div>
+      <div class="release-info">
+        <div class="new">DAROCK BAND · SINGLE · 2026</div>
+        <h3>NEXT TO <span>ME.</span></h3>
+        <p>Our 2026 release. A new chapter in the DAROCK story.<br>Press play and listen to “Next To Me”.</p>
+        <a class="spotify" href="YOUR_SPOTIFY_LINK" target="_blank" rel="noopener"><b>●</b> Listen on Spotify <span>↗</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="band">
+  <div class="wrap">
+    <div class="kicker">03 / The people behind the sound</div>
+    <h2 class="title">MEET <span class="red">DAROCK.</span></h2>
+    <div class="band-grid">
+      <article class="member"><div class="member-photo">ADD PHOTO</div><div class="member-info"><h3>Mehdi</h3><p>Bass Guitar</p></div></article>
+      <article class="member"><div class="member-photo">ADD PHOTO</div><div class="member-info"><h3>Abdjalil</h3><p>Lead Guitar</p></div></article>
+      <article class="member"><div class="member-photo">ADD PHOTO</div><div class="member-info"><h3>Hamouda</h3><p>Vocals</p></div></article>
+      <article class="member"><div class="member-photo">ADD PHOTO</div><div class="member-info"><h3>Oussama</h3><p>Rhythm Guitar</p></div></article>
+      <article class="member"><div class="member-photo">ADD PHOTO</div><div class="member-info"><h3>Hamza</h3><p>Drums</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="gallery-head"><div><div class="kicker">04 / The archive</div><h2 class="title">LOUD <span class="red">MEMORIES.</span></h2></div><p>Live · Rehearsals · Behind the scenes</p></div>
+    <div class="gallery-grid">
+      <div class="shot"><span>MAIN BAND PHOTO</span></div>
+      <div class="shot"><span>LIVE 01</span></div>
+      <div class="shot"><span>BACKSTAGE</span></div>
+      <div class="shot"><span>LIVE 02</span></div>
+      <div class="shot"><span>REHEARSAL</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <div class="kicker">Safi, Morocco · Since 2025</div>
+    <h2>STAY <span>LOUD.</span></h2>
+    <p>FOLLOW THE JOURNEY · MORE MUSIC COMING</p>
+    <div class="social-row">
+      <a href="YOUR_INSTAGRAM_LINK" target="_blank" rel="noopener">Instagram ↗</a>
+      <a href="YOUR_SPOTIFY_LINK" target="_blank" rel="noopener">Spotify ↗</a>
+      <a href="YOUR_YOUTUBE_LINK" target="_blank" rel="noopener">YouTube ↗</a>
+      <a href="mailto:YOUR_EMAIL">Booking / Contact ↗</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer><span>© 2026 DAROCK BAND</span><span>Made with noise in Safi, Morocco.</span></footer>
+<script>
+const nav = document.querySelector('.nav');
+document.querySelectorAll('.nav a').forEach(link => link.addEventListener('click', () => nav.classList.remove('open')));
+</script>
+</body>
+</html>
